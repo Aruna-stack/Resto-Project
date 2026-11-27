@@ -19,7 +19,8 @@ A responsive restaurant website built using HTML, CSS, and JavaScript.
 ```text
 Spice-Garden/
 ├── index.html
-├── style.css
+├──css/
+    ├──style.css
 ├── script.js
 └── images/
     ├── hero.jpg
