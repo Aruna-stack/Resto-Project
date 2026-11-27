@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spice Garden restaurant - delicious food and great dining.">
+  <title>Spice Garden | Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">SPICE GARDEN</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO SPICE GARDEN</p>
+        <h1>Good Food.<br>Great Moments.</h1>
+        <p>Fresh ingredients, authentic flavours and
+          unforgettable dining experiences.</p>
+        <a href="#menu" class="btn">Explore Our Menu</a>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <p class="eyebrow">OUR MENU</p>
+      <h2>Popular Dishes</h2>
+
+      <div class="filters">
+        <button class="filter active" data-category="all">All</button>
+        <button class="filter" data-category="main">Main Course</button>
+        <button class="filter" data-category="starter">Starters</button>
+      </div>
+
+      <div class="food-grid">
+        <article class="food-card" data-category="main">
+          <img src="images/food-2.png" alt="Delicious biryani">
+          <h3>Chicken Biryani</h3>
+          <p>Authentic aromatic biryani.</p>
+          <strong>₹220</strong>
+        </article>
+
+        <article class="food-card" data-category="main">
+          <img src="images/food-1.png" alt="Paneer dish">
+          <h3>Paneer Special</h3>
+          <p>Rich and creamy paneer curry.</p>
+          <strong>₹180</strong>
+        </article>
+
+        <article class="food-card" data-category="starter">
+          <img src="images/food-3.png" alt="Restaurant starter">
+          <h3>Veg Starter</h3>
+          <p>Crispy and delicious bites.</p>
+          <strong>₹120</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <p class="eyebrow">OUR STORY</p>
+      <h2>Made with Passion</h2>
+      <p>At Spice Garden, we believe great food
+        brings people together. Every dish is
+        prepared with care and fresh ingredients.</p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">VISIT US</p>
+      <h2>Let's Have a Great Meal</h2>
+      <p>Chennai, Tamil Nadu</p>
+      <a class="btn" href="https://wa.me/919876543210"
+         target="_blank" rel="noopener">
+        Order on WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Spice Garden. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
